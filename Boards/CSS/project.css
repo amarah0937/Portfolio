@@ -1,36 +1,62 @@
 /* Page styling */
 header {
     background-color: pink;
-    color:black
+    color:#608020;
+    background-image: url("../media/main/lace.jpg");
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
+
+/* header::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* Stretches to fill the container 
+  background-image: url("../media/main/lace1.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4; /* Adjust transparency (0.0 to 1.0) 
+  z-index: -1; /* Places the image behind your text 
+}
+*/
 
 body {
   display: grid;
-    margin: 0;
-    padding: 0;
-    font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", "Chalkboard";
+  color: black;
+  margin: 0;
+  padding: 0;
+  font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", "Chalkboard";
 }
 
 footer {
-    background-color: rgb(77, 26, 126);
-    color: white;
-    width: 100%;
-    height: auto;
-    display: block;
-    position: static;
-    bottom: auto;
-    margin: 0;
-    margin-top: 10%;
-    overflow: auto;
+  background-color: rgb(77, 26, 126);
+  color: white;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  position: static;
+  bottom: auto;
+  margin: 0;
+ /* margin-top: 10%; */
+  padding: 5%;
+  overflow: auto;
+}
+
+footer #logo {
+  background-color: rgb(0, 0, 0);
+  padding: 5%;
+  padding-bottom: 50%;
 }
 
 
 /* ============= Link and header styling ================= */
 
 #logo {
-    width: 250px;
-    height: auto;
-    display:inline;
+  padding: 2%;
+  width: 250px;
+  height: auto;
+  display:inline;
+  background-image: url("");
 }
 
 .mainNav { 
@@ -39,7 +65,6 @@ footer {
   padding: 0;
   display: flex;
   justify-content: center;
-  background-color: #838080;
 }
 
 .mainNav li a {
@@ -47,16 +72,29 @@ footer {
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
+  margin-top: 0;
 }
 
 
 .mainNav li {
   float: left;
-  border-left: 1px solid #bbbbbb;
+  border-left: 1px solid white;
 }
 
+/*
 .mainNav li:last-child {
   border-right: 1px solid #bbbbbb;
+}
+*/
+
+.flexbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer h2{
+  justify-content: left;
 }
 
 .footerNav, .socialsNav {

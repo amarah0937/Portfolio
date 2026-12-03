@@ -1,10 +1,12 @@
 /* ======= Intro Styling ========== */
 .intro {
-    background-color:  pink;
+    box-shadow: 5px 5px 0px 1px rgb(172, 167, 167);
     justify-content: center;
     text-align: center;
     margin: 3%;
     padding: 3%;
+    margin-top: 7%;
+    background-color: pink;
 }
 
 section h1{
@@ -14,10 +16,12 @@ section h1{
 /* ======== Gallery Styling ========== */
 
 .objs-item {
+    background-color:  rgba(247, 232, 247, 0.726);
     width: 30%;
-    box-shadow: 0px 4px 12px pink;
+    box-shadow: 0px 4px 12px 2px pink;
     margin: 3%;
     padding: 3%;
+    border-radius: 3%;
 }
 
 .gallery, .objs, .marketing {
@@ -28,9 +32,16 @@ section h1{
   box-sizing: border-box;
 }
 
+.main{
+    margin-top: 5%;
+    background-color: rgb(46, 46, 46);
+}
+
 .gallery-item {
+    box-shadow: 0px 3px 10px 1px rgb(172, 167, 167);
+    background-color: rgba(245, 245, 245, 0.815);
     margin: auto;
-    margin-bottom: 5%;
+    margin: 5%;
     border: 1px solid #ccc;
     width: 400px;
     height: 475px;
@@ -49,16 +60,16 @@ section h1{
 }
 
 #marketing {
-    margin: 2%;
+    margin: 5% auto;
     padding: 2%;
-    box-shadow: 0px 4px 12px pink;
-    max-width: 95%;
 }
 
 .marketing .gallery-item {
     width: 325px;
     margin: 2%;
 }
+
+
 
 
 
