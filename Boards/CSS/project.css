@@ -28,6 +28,16 @@ body {
   font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", "Chalkboard";
 }
 
+.intro {
+    box-shadow: 5px 5px 0px 1px rgb(172, 167, 167);
+    justify-content: center;
+    text-align: center;
+    margin: 3%;
+    padding: 3%;
+    margin-top: 7%;
+    background-color: pink;
+}
+
 footer {
   background-color: rgb(77, 26, 126);
   color: white;
